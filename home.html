@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/jpg" href="public/images/bg-3.png"/>
+    <link rel="stylesheet" href="public/css/style.css" />
+    <title>Anime-Syberpunk</title>
+</head>
+
+<body>
+<!-- 
+  <main class="contactsMain3">
+    <img src="public/images/bg-4.png" alt="" class="mainImg">
+    <img src="public/images/bg-1.png" alt="" class="mainImg">
+    <img src="public/images/bg-2.png" alt="" class="mainImg">
+    <img src="public/images/bg-3.png" alt="" class="mainImg">
+    <img src="public/images/bg-4.png" alt="" class="mainImg">
+
+    <div class="tableDiv" id="mediaDiv">
+      <button class="closeBtn">
+       <img src="public/images/close.png" alt="" class="second">
+    </button>
+    <img src="public/images/hidden-1.png" alt="" class="animehidden">
+ </div>
+
+ <div class="tableDiv" id="mediaDiv2">
+  <button class="closeBtn">
+       <img src="public/images/close.png" alt="" class="second">
+    </button>
+   <img src="public/images/hidden-2.png" alt="" class="animehidden">
+ </div>
+ 
+ <div class="tableDiv" id="sliderDiv">
+  <button class="closeBtn">
+       <img src="public/images/close.png" alt="" class="second">
+    </button>
+   <img src="public/images/hidden-3.png" alt="" class="animehidden2">
+ </div>
+ 
+ <div class="tableDiv" id="mediaDiv3">
+   <button class="closeBtn">
+       <img src="public/images/close.png" alt="" class="second">
+    </button>
+   <img src="public/images/additional-2.png" alt="" class="animehidden">
+ </div>
+      </div>
+ 
+ 
+    <section class="boxes">
+       <button class="playBtn">
+              <img src="public/images/galery.png" border="0" class="first"/>   
+              </button>               
+  </section>
+ 
+         <section class="boxes2">
+ <button class="playBtn">
+           <img src="public/images/product.png" border="0" class="first" id="product"/>
+         </button> 
+         </section>
+ 
+          <section class="boxes3">
+              <button class="playBtn">
+            <img src="public/images/bg-3.png" border="0" class="first" id="third"/>
+             </button>
+          </section>
+ 
+          <section class="boxes4">
+              <button class="playBtn">
+           <img src="public/images/bg-5.png" border="0" class="first"/>
+             </button>
+          </section>
+   
+ <div class="services">
+   <img src="public/images/serv-1.png" alt="" class="services1">
+   <img src="public/images/serv-2.png" alt="" class="services1">
+   <img src="public/images/serv-3.png" alt="" class="services1">
+   <img src="public/images/serv-4.png" alt="" class="services1">
+ </div>
+    
+ </main> -->
+
+ <main>
+     <header class="header">
+            <nav>
+                <ul>
+                <li><a href="/">Начало</a></li>
+                <li><a href="/items/dashboard">Рецепти</a></li>
+                <li><a href="/search">Търси</a></li>
+            </ul>
+            </nav>
+        </header>
+    <section class="search-container">
+            <h2>Десерти</h2>
+            <form action="/search" method="GET">
+                <input type="text" id="search" name="search" placeholder="Търси рецепти...">
+                <button type="submit">Търси</button>
+            </form>
+             <article class="recipe">
+                <img src="public/images/des-1.png" alt="">
+                <a href="/items/{{_id}}/details">Чиизкейк</a>
+            </article>
+             <article class="recipe">
+                <img src="public/images/des-2.png" alt="">
+                <a href="/items/{{_id}}/details">Веган сладолед</a>
+            </article>
+            <article class="recipe">
+              <iframe referrerpolicy="no-referrer-when-downgrade" frameborder="0" allowfullscreen="" src="public/images/video.mp4" allow="autoplay"></iframe>
+                <a href="/items/{{_id}}/details">най-вкусния десерт</a>
+            </article>
+         
+           
+        </section>
+</main>
+    
+ <footer>
+  © VickySite - Ако сайтът ви е харесал, кликнете
+  <a href="https://vickysite.github.io/3/about.html"><span>тук</span></a>
+</footer>
+       
+    </body>
+    
+</html>
+
+<script src="helper.js"></script>
+
